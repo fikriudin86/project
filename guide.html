@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guide Pendakian</title>
+    <link rel="stylesheet" href="guide.css">
+</head>
+<body>
+    <header>
+        <h1>Guide Pendakian</h1>
+    </header>
+
+    <main>
+        <section id="formSection">
+            <h3>Form Data Guide</h3>
+            <form id="formGuide">
+                <input type="hidden" id="idGuide">
+                <label>Nama Guide :</label><br>
+                <input type="text" id="namaGuide" placeholder="Masukkan nama guide" required><br>
+
+                <label>Pengalaman :</label><br>
+                <input type="text" id="pengalamanGuide" placeholder="Contoh: 5 tahun pengalaman" required><br>
+
+                <button type="button" id="simpanGuide">Simpan</button>
+                <button type="button" id="resetGuide">Batal</button>
+            </form>
+        </section>
+
+        <section id="tableSection">
+            <h3>Daftar Guide</h3>
+            <table id="tabelGuide">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Nama</th>
+                        <th>Pengalaman</th>
+                        <th>Aksi</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </section>
+
+        <a href="index.html">← Kembali</a>
+    </main>
+
+    <script src="guide.js"></script>
+</body>
+</html>

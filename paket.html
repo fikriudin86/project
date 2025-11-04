@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paket Pendakian</title>
+    <link rel="stylesheet" href="paket.css">
+</head>
+<body>
+    <header>
+        <h1>Paket Pendakian</h1>
+    </header>
+
+    <main>
+        <table id="paketTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nama Paket</th>
+                    <th>Fasilitas</th>
+                    <th>Harga</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>1</td><td>Paket Hemat</td><td>Tenda, Makan 2x</td><td>Rp 800.000</td></tr>
+                <tr><td>2</td><td>Paket Lengkap</td><td>Guide, Makan 3x, Transport</td><td>Rp 1.200.000</td></tr>
+            </tbody>
+        </table>
+
+        <section id="formTambah">
+            <h3>Tambah Paket Baru</h3>
+            <input type="text" id="namaPaket" placeholder="Nama Paket">
+            <input type="text" id="fasilitas" placeholder="Fasilitas">
+            <input type="text" id="harga" placeholder="Harga (contoh: Rp 900.000)">
+            <button id="tambahBtn">Tambah</button>
+        </section>
+
+        <a href="index.html">← Kembali</a>
+    </main>
+
+    <script src="Paket.js"></script>
+</body>
+</html>

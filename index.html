@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summit-Jatim</title>
+    <link rel="stylesheet" href="stlye.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header">
+            <a class="brand" href="index.html">7-Summit-Jatim</a>
+            <nav class="main-nav">
+                <a href="paket.html" class="nav-link">Paket Pendaki</a>
+                <a href="guide.html" class="nav-link">Guide</a>
+                <a href="pemesanan.html" class="nav-link">Pemesanan</a>
+                <a href="login.html" class="nav-link auth">Login</a>
+                <a href="registrasi.html" class="nav-link auth">Daftar</a>
+
+            </nav>
+
+            <button id="navToggle" class="nav-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="awal">
+            <div class="container">
+                <h2>7-Summit-Jatim</h2>
+                <p class="teks">
+                    Menyajikan informasi mengenai bagi para pendaki untuk merencanakan Pendakian Gunung khususnya di Jawa Timur
+                </p>
+            </div>
+        </section>
+
+        <section class="filters container">
+            <div class="daerah">
+                <h5 class="tag active">Jawa Timur</h5>
+            </div>
+
+            <div class="search">
+                <input id="searchInput" type="search" placeholder="Cari gunung dan jalur...">
+                <button id="searchBtn">Cari</button>
+            </div>
+        </section>
+
+        <section class="mountain-list container" id="mountainList">
+            <!-- Kartu jalur/gunung (diisi via JS) -->
+        </section>
+
+        <section class="about container">
+            <h2>Tentang</h2>
+            <p>
+                Go - Puncak adalah website &amp; sumber informasi untuk membantu pendaki membeli tiket pendakian lengkap:
+                dengan jalur pendaki.
+            </p>
+
+            <div class="feature">
+                <div class="feature">
+                    <h3>Feedback</h3>
+                    <p>Pengalaman &amp; rating dari komunitas</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>Summit-Jatim</strong>
+            </div>
+            <div class="social">
+                <p>Kontak Kami</p>
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="Facebook">Facebook</a>
+            </div>
+        </div>
+        <div class="lanjutan"> 2025 © Go 7-Summit-Jatim All Rights Reserved </div>
+    </footer>
+
+    <script src="list.js"></script>
+</body>
+</html>
